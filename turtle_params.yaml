@@ -1,0 +1,5 @@
+turtle_controller:
+  ros__parameters:
+    color_1: [255, 0, 0]     # right side (x >= 5.5): red
+    color_2: [0, 255, 0]     # left side  (x <  5.5): green
+    turtle_velocity: 1.0     # left side; right side uses 2x this value
